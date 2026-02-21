@@ -3,192 +3,173 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AXORA | Fast Revision</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+<title>AXORA - 2nd PUC Smart Study</title>
 
 <style>
 *{
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:'Poppins',sans-serif;
+font-family:'Segoe UI',sans-serif;
 }
 
 body{
-background: radial-gradient(circle at top,#0f172a,#020617);
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
 color:white;
-overflow-x:hidden;
+line-height:1.6;
 }
 
-/* HEADER */
 header{
-position:fixed;
-width:100%;
-padding:20px 50px;
-display:flex;
-justify-content:space-between;
-align-items:center;
-background:rgba(0,0,0,0.4);
-backdrop-filter:blur(10px);
-z-index:1000;
+text-align:center;
+padding:60px 20px;
 }
 
 .logo{
-font-size:28px;
-font-weight:800;
-letter-spacing:2px;
-color:#38bdf8;
+font-size:60px;
+font-weight:900;
+letter-spacing:6px;
+background:linear-gradient(90deg,#FFD700,#FFA500,#FF4500);
+-webkit-background-clip:text;
+color:transparent;
+animation: glow 3s infinite alternate;
 }
 
-/* HERO */
-.hero{
-height:100vh;
-display:flex;
-flex-direction:column;
-justify-content:center;
-align-items:center;
-text-align:center;
-background:linear-gradient(135deg,#1e3a8a,#0ea5e9);
-animation:gradientMove 6s infinite alternate;
+@keyframes glow{
+from{text-shadow:0 0 10px #FFD700;}
+to{text-shadow:0 0 30px #FF8C00;}
 }
 
-@keyframes gradientMove{
-0%{background-position:left;}
-100%{background-position:right;}
-}
-
-.hero h1{
-font-size:80px;
-font-weight:800;
-letter-spacing:5px;
-margin-bottom:20px;
-animation:fadeIn 2s ease-in-out;
-}
-
-.hero p{
+.tagline{
 font-size:20px;
-max-width:700px;
+margin-top:15px;
 opacity:0.9;
-animation:fadeIn 3s ease-in-out;
 }
 
-@keyframes fadeIn{
-0%{opacity:0;transform:translateY(30px);}
-100%{opacity:1;transform:translateY(0);}
+.motivation{
+margin-top:20px;
+font-size:18px;
+color:#FFD700;
 }
 
-/* SECTION */
 section{
-padding:100px 10%;
-text-align:center;
-border-top:1px solid rgba(255,255,255,0.1);
-}
-
-section h2{
-font-size:40px;
-color:#38bdf8;
-margin-bottom:20px;
-}
-
-.card{
-background:rgba(255,255,255,0.05);
-padding:40px;
-margin:20px auto;
+max-width:1100px;
+margin:30px auto;
+padding:30px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
 border-radius:20px;
-width:80%;
-backdrop-filter:blur(15px);
-transition:0.5s;
+box-shadow:0 8px 32px rgba(0,0,0,0.3);
 }
 
-.card:hover{
-transform:translateY(-10px);
-box-shadow:0 0 40px rgba(56,189,248,0.6);
+h2{
+margin-bottom:15px;
+color:#FFD700;
+font-size:28px;
 }
 
-/* FOOTER */
+p{
+margin-bottom:10px;
+color:#eee;
+}
+
+ul{
+margin-left:20px;
+margin-bottom:15px;
+}
+
+li{
+margin-bottom:6px;
+}
+
 footer{
-padding:40px;
 text-align:center;
-background:#020617;
-color:#94a3b8;
-}
-
-/* MOBILE */
-@media(max-width:768px){
-.hero h1{font-size:45px;}
-section h2{font-size:28px;}
-.card{width:95%;}
+padding:20px;
+opacity:0.7;
+font-size:14px;
 }
 </style>
-</head>
 
+</head>
 <body>
 
 <header>
 <div class="logo">AXORA</div>
+<div class="tagline">2nd PUC Smart Study Portal</div>
+<div class="motivation">
+"Dream Big. Study Smart. Score 90+ with Confidence 🚀"
+</div>
 </header>
 
-<div class="hero">
-<h1>AXORA</h1>
-<p>
-"ಶಿಕ್ಷಣವೇ ಮನುಷ್ಯನನ್ನು ಶ್ರೇಷ್ಠನಾಗಿಸುವ ಶಕ್ತಿ;  
-ಅದು ಜೀವನದ ದಿಕ್ಕನ್ನು ಬದಲಿಸುವ ಬೆಳಕು."
-</p>
-</div>
-
 <section>
-<h2>Physics</h2>
-<div class="card">
-⚡ All Updates Coming Soon  
-Premium Fast Revision Modules Under Development
-</div>
+<h2>📘 Physics</h2>
+<p>ದ್ವಿತೀಯ ಪಿಯುಸಿ (2nd PUC) ಫಿಸಿಕ್ಸ್ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಆರಾಮವಾಗಿ ಮತ್ತು ಉತ್ತಮ ಅಂಕಗಳನ್ನು ಗಳಿಸಲು ಕರ್ನಾಟಕ ಶಾಲಾ ಪರೀಕ್ಷೆ ಮತ್ತು ಮೌಲ್ಯನಿರ್ಣಯ ಮಂಡಳಿ (KSEAB) ಬಿಡುಗಡೆ ಮಾಡಿರುವ ಹೊಸ ಬ್ಲೂಪ್ರಿಂಟ್ (Blueprint) ಪ್ರಕಾರ ಕೆಲವು ಸ್ಮಾರ್ಟ್ ಹಾದಿಗಳು ಇಲ್ಲಿವೆ.
+
+ಸರ್ಕಾರದ ಅಧಿಕೃತ ಮಾಹಿತಿಯಂತೆ (2025-26), ನಿಮ್ಮ ಫಿಸಿಕ್ಸ್ ಪತ್ರಿಕೆಯು ಒಟ್ಟು 100 ಅಂಕಗಳಿಗೆ ಇರುತ್ತದೆ:
+
+Theory (ಥಿಯರಿ): 70 ಅಂಕಗಳು
+
+Practicals (ಪ್ರಾಯೋಗಿಕ): 30 ಅಂಕಗಳು
+
+1. ಪರೀಕ್ಷಾ ಮಾದರಿ (Exam Pattern - 70 Marks Theory)
+ಹೊಸ ಮಾದರಿಯಂತೆ ಪಶ್ನೆಪತ್ರಿಕೆಯಲ್ಲಿ ಸುಲಭವಾಗಿ ಅಂಕ ಗಳಿಸಲು ಹೆಚ್ಚಿನ ಅವಕಾಶವಿದೆ:
+
+ಭಾಗ (Part)	ಪ್ರಶ್ನೆಯ ವಿಧ	ಅಂಕಗಳು	ಗಮನಿಸಬೇಕಾದ ಅಂಶ
+Part A	MCQ & ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿ	20 ಅಂಕಗಳು	15 MCQ + 5 Fill in the blanks. ಇಲ್ಲಿ ಪೂರ್ಣ ಅಂಕ ಪಡೆಯುವುದು ಸುಲಭ.
+Part B	ಅತಿ ಕಿರು ಉತ್ತರ (2 ಅಂಕ)	10 ಅಂಕಗಳು	8 ಪ್ರಶ್ನೆಗಳಲ್ಲಿ 5ಕ್ಕೆ ಉತ್ತರಿಸಬೇಕು.
+Part C	ಕಿರು ಉತ್ತರ (3 ಅಂಕ)	15 ಅಂಕಗಳು	8 ಪ್ರಶ್ನೆಗಳಲ್ಲಿ 5ಕ್ಕೆ ಉತ್ತರಿಸಬೇಕು.
+Part D	ದೀರ್ಘ ಉತ್ತರ (5 ಅಂಕ)	25 ಅಂಕಗಳು	ಇದರಲ್ಲಿ Numerical Problems (ಲೆಕ್ಕಗಳು) ಕೂಡ ಸೇರಿರುತ್ತವೆ.
+
+Export to Sheets
+
+2. ಅತಿ ಹೆಚ್ಚು ಅಂಕ ತರುವ ಅಧ್ಯಾಯಗಳು (High Weightage Chapters)
+ಕೆಳಗಿನ ಅಧ್ಯಾಯಗಳ ಮೇಲೆ ಹೆಚ್ಚು ಗಮನ ಹರಿಸಿದರೆ ಕಡಿಮೆ ಸಮಯದಲ್ಲಿ ಹೆಚ್ಚು ಅಂಕ ಗಳಿಸಬಹುದು:
+
+Current Electricity (13 ಅಂಕಗಳು): ಇದು ಅತಿ ಹೆಚ್ಚು ಅಂಕ ಹೊಂದಿರುವ ಚಾಪ್ಟರ್. ಇದರಲ್ಲಿ 5 ಅಂಕದ ಲೆಕ್ಕ (Numerical) ಬರುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು.
+
+Electric Charges & Fields (11 ಅಂಕಗಳು): ಡೆರಿವೇಶನ್ (Derivations) ಗಳಿಗೆ ಮುಖ್ಯ.
+
+Moving Charges and Magnetism (11 ಅಂಕಗಳು): ಕಾನ್ಸೆಪ್ಟ್ ಆಧಾರಿತ ಪ್ರಶ್ನೆಗಳು ಬರುತ್ತವೆ.
+
+Ray Optics (10 ಅಂಕಗಳು): ಡಯಾಗ್ರಾಮ್ ಮತ್ತು ಲೆಕ್ಕಗಳಿಗೆ ತುಂಬಾ ಸುಲಭ.
+
+Electrostatic Potential & Capacitance (11 ಅಂಕಗಳು).
+
+3. ಆರಾಮಾಗಿ ಪಾಸ್ ಆಗಲು ಮತ್ತು ಸ್ಕೋರ್ ಮಾಡಲು ಟಿಪ್ಸ್
+Passing Package: ನೀವು ಕಷ್ಟ ಪಡದೆ ಪಾಸ್ ಆಗಬೇಕೆಂದರೆ Modern Physics (Dual Nature, Atoms, Nuclei) ಮತ್ತು Semiconductors ಓದಿ. ಇವು ಸುಲಭವಾಗಿ ಅರ್ಥವಾಗುತ್ತವೆ ಮತ್ತು ಸುಮಾರು 20-22 ಅಂಕಗಳನ್ನು ತಂದುಕೊಡುತ್ತವೆ.
+
+ಡಯಾಗ್ರಾಮ್‌ಗಳು (Diagrams): ಫಿಸಿಕ್ಸ್‌ನಲ್ಲಿ ಚಿತ್ರಗಳಿಗೆ ಹೆಚ್ಚಿನ ಅಂಕವಿರುತ್ತದೆ. ಪೆನ್ಸಿಲ್‌ನಿಂದ ನೀಟಾಗಿ ಬರೆದು ಭಾಗಗಳನ್ನು ಗುರುತಿಸುವುದನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿ (ಉದಾ: Cyclotron, Van de Graaff generator, AC Generator).
+
+Numerical Problems: ಕೇವಲ 3-4 ಅಧ್ಯಾಯಗಳ (Current Electricity, Ray Optics, EMI) ಫಾರ್ಮುಲಾಗಳನ್ನು ಕಲಿತರೆ ಸಾಕು, 10-15 ಅಂಕಗಳ ಲೆಕ್ಕಗಳನ್ನು ಸುಲಭವಾಗಿ ಬಿಡಿಸಬಹುದು.
+
+Model Question Papers: KSEAB ಬಿಡುಗಡೆ ಮಾಡಿರುವ ಮಾದರಿ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆಗಳನ್ನು ಕನಿಷ್ಠ 2 ಬಾರಿ ಬಿಡಿಸಿ. ಶೇ. 40-50 ರಷ್ಟು ಪ್ರಶ್ನೆಗಳು ಅದೇ ಮಾದರಿಯಲ್ಲಿರುತ್ತವೆ.
+
+4. ಸರ್ಕಾರಿ ಮೂಲದ ಪುರಾವೆ (Official Proof)
+ನೀವು ಹೆಚ್ಚಿನ ಅಧಿಕೃತ ಮಾಹಿತಿ ಅಥವಾ ಬ್ಲೂಪ್ರಿಂಟ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಇಚ್ಛಿಸಿದರೆ, ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಭೇಟಿ ನೀಡಬಹುದು:
+
+Official Website: kseab.karnataka.gov.in ಅಥವಾ dpue-exam.karnataka.gov.in
+
+ಮುಂದಿನ ಹೆಜ್ಜೆ: ನಿಮಗೆ ಯಾವುದಾದರೂ ನಿರ್ದಿಷ್ಟ ಚಾಪ್ಟರ್‌ನ ಮುಖ್ಯ ಪ್ರಶ್ನೆಗಳು ಅಥವಾ 5 ಅಂಕದ ಪ್ರಮುಖ ಡೆರಿವೇಶನ್‌ಗಳ ಪಟ್ಟಿ ಬೇಕಿದ್ದಲ್ಲಿ ಕೇಳಿ, ನಾನು ಸಹಾಯ ಮಾಡುತ್ತೇನೆ. ಅಥವಾ ನಿಮಗೆ ಯಾವುದಾದರೂ ಲೆಕ್ಕ (Numerical) ಅರ್ಥವಾಗದಿದ್ದರೆ ತಿಳಿಸಿ, ಸರಳವಾಗಿ ವಿವರಿಸುವೆ.</p>
 </section>
 
 <section>
-<h2>Chemistry</h2>
-<div class="card">
-🧪 All Updates Coming Soon  
-Advanced Reaction Sheets & Smart Notes Loading
-</div>
+<h2>🧪 Chemistry</h2>
+<p>ಕೆಮಿಸ್ಟ್ರಿ (Chemistry) ವಿಷಯದಲ್ಲಿ ಆರಾಮವಾಗಿ ಅಂಕ ಗಳಿಸಲು ಇಲ್ಲಿದೆ ಸಂಪೂರ್ಣ ಪ್ಲಾನ್. ಫಿಸಿನ್ಸ್‌ಗೆ ಹೋಲಿಸಿದರೆ ಕೆಮಿಸ್ಟ್ರಿಯಲ್ಲಿ ಸ್ಕೋರ್ ಮಾಡುವುದು ಸುಲಭ, ಏಕೆಂದರೆ ಇಲ್ಲಿ ಪ್ರಶ್ನೆಗಳು ನೇರವಾಗಿರುತ್ತವೆ.ಕರ್ನಾಟಕ ಶಾಲಾ ಪರೀಕ್ಷೆ ಮತ್ತು ಮೌಲ್ಯನಿರ್ಣಯ ಮಂಡಳಿ (KSEAB) ಹೊಸ ಬ್ಲೂಪ್ರಿಂಟ್ ಪ್ರಕಾರ ವಿವರಗಳು ಇಲ್ಲಿವೆ:1. ಕೆಮಿಸ್ಟ್ರಿ ಪರೀಕ್ಷಾ ಮಾದರಿ (70 Marks Theory)ಭಾಗ (Part)ಪ್ರಶ್ನೆಯ ವಿಧಅಂಕಗಳುಟಿಪ್ಸ್Part AMCQ & ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿ20 ಅಂಕಗಳು15 MCQ + 5 Fill in the blanks. ಪಠ್ಯಪುಸ್ತಕದ ಹಿಂಭಾಗದ ಪ್ರಶ್ನೆಗಳನ್ನು ಓದಿ.Part B2 ಅಂಕದ ಪ್ರಶ್ನೆಗಳು6 ಅಂಕಗಳು6 ಪ್ರಶ್ನೆಗಳಲ್ಲಿ 3ಕ್ಕೆ ಉತ್ತರಿಸಬೇಕು.Part C3 ಅಂಕದ ಪ್ರಶ್ನೆಗಳು9 ಅಂಕಗಳು6 ಪ್ರಶ್ನೆಗಳಲ್ಲಿ 3ಕ್ಕೆ ಉತ್ತರಿಸಬೇಕು. (Inorganic Chemistry ಹೆಚ್ಚಿರುತ್ತದೆ)Part D5 ಅಂಕದ ಪ್ರಶ್ನೆಗಳು35 ಅಂಕಗಳು11 ಪ್ರಶ್ನೆಗಳಲ್ಲಿ 7ಕ್ಕೆ ಉತ್ತರಿಸಬೇಕು. (Physical & Organic)2. ಅತಿ ಹೆಚ್ಚು ಅಂಕ ತರುವ ಅಧ್ಯಾಯಗಳು (High Weightage)ಕೆಳಗಿನ ಅಧ್ಯಾಯಗಳನ್ನು ಚೆನ್ನಾಗಿ ಓದಿಕೊಂಡರೆ ನೀವು 50+ ಅಂಕಗಳನ್ನು ಸುಲಭವಾಗಿ ಪಡೆಯಬಹುದು:Solutions (9 ಅಂಕಗಳು): ಇದರಲ್ಲಿ ಒಂದು ಲೆಕ್ಕ (Numerical) ಮತ್ತು 'Henry’s Law' ಅಥವಾ 'Raoult’s Law' ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಖಚಿತ.Electrochemistry (9 ಅಂಕಗಳು): Kohlrausch's law ಮತ್ತು Nernst equation ಮೇಲಿನ ಲೆಕ್ಕಗಳು ಮುಖ್ಯ.Chemical Kinetics (9 ಅಂಕಗಳು): First-order reaction ನ 'Derivation' ಮತ್ತು 'Half-life' ಲೆಕ್ಕಗಳು ಗ್ಯಾರಂಟಿ.d and f Block Elements (9 ಅಂಕಗಳು): Lanthanoid contraction ಮತ್ತು ಗುಣಲಕ್ಷಣಗಳ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಬರುತ್ತದೆ.Aldehydes, Ketones and Carboxylic Acids (10 ಅಂಕಗಳು): ಇದು ಆರ್ಗಾನಿಕ್ ಕೆಮಿಸ್ಟ್ರಿಯಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಅಂಕ ಹೊಂದಿರುವ ಚಾಪ್ಟರ್.Biomolecules (7 ಅಂಕಗಳು): ಇದು ಅತಿ ಸುಲಭವಾದ ಚಾಪ್ಟರ್. Vitamins, Glucose structure ಮತ್ತು Proteins ಬಗ್ಗೆ ಓದಿ.3. ಸ್ಮಾರ್ಟ್ ಸ್ಟಡಿ ಟಿಪ್ಸ್ (Smart Study Tips)Named Reactions: ಆರ್ಗಾನಿಕ್ ಕೆಮಿಸ್ಟ್ರಿಯಲ್ಲಿ ಹೆಸರುಳ್ಳ ಕ್ರಿಯೆಗಳು (Named Reactions) ಅತಿ ಮುಖ್ಯ. ಉದಾಹರಣೆಗೆ: Wurtz reaction, Reimer-Tiemann reaction, Cannizzaro reaction, Aldol condensation. ಇವುಗಳನ್ನು ಒಂದು ಕಡೆ ಬರೆದಿಟ್ಟುಕೊಳ್ಳಿ.Numerical Problems: ಮೊದಲ ಮೂರು ಚಾಪ್ಟರ್‌ಗಳಿಂದ (Solutions, Electrochemistry, Kinetics) ಮಾತ್ರ ಲೆಕ್ಕಗಳು ಬರುತ್ತವೆ. ಫಾರ್ಮುಲಾಗಳನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳಿ.Inorganic Chemistry: 'd and f block' ಮತ್ತು 'Coordination Compounds' ಚಾಪ್ಟರ್‌ಗಳಲ್ಲಿ ಬಣ್ಣ (Color), ಆಯಸ್ಕಾಂತೀಯ ಗುಣ (Magnetic property) ಮತ್ತು IUPAC ಹೆಸರುಗಳನ್ನು ಕಲಿಯಿರಿ.Distinction Tests: ಎರಡು ಸಂಯುಕ್ತಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸ ತಿಳಿಯುವ ಪರೀಕ್ಷೆಗಳು (ಉದಾ: Lucas test, Tollens' test) ಪಕ್ಕಾ ಬರುತ್ತವೆ.4. ಪಾಸ್ ಆಗಲು ಸುಲಭದ ಹಾದಿ (Passing Package)ನೀವು ಕೇವಲ ಪಾಸ್ ಆಗಬೇಕು ಅಥವಾ ಡೆಡ್-ಲೈನ್‌ನಲ್ಲಿದ್ದರೆ ಇವುಗಳನ್ನು ಮಾತ್ರ ಓದಿ:Biomolecules (7 ಅಂಕ)Haloalkanes and Haloarenes (6 ಅಂಕ)Chemical Kinetics ಡೆರಿವೇಶನ್ (5 ಅಂಕ)Part A (MCQ & Fill in the blanks) (20 ಅಂಕ)ಸರ್ಕಾರಿ ದಾಖಲೆ ಪುರಾವೆ: ಹೆಚ್ಚಿನ ಮಾಹಿತಿ ಮತ್ತು ಅಧಿಕೃತ ಮಾಡೆಲ್ ಪೇಪರ್‌ಗಳಿಗಾಗಿ kseab.karnataka.gov.in ವೆಬ್‌ಸೈಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿ.</p>
 </section>
 
 <section>
-<h2>Biology</h2>
-<div class="card">
-🧬 All Updates Coming Soon  
-High Quality Diagrams & Genetics Notes Preparing
-</div>
+<h2>📐 Mathematics</h2>
+<p>ಮ್ಯಾಥ್ಸ್ (Mathematics) ವಿಷಯ ಅಂದ ಕೂಡಲೇ ಭಯಪಡಬೇಡಿ! ಇದು ಸರಿಯಾದ ಪ್ಲಾನ್ ಇದ್ದರೆ ಅತಿ ಹೆಚ್ಚು ಅಂಕ (Scoring) ಗಳಿಸಲು ಇರುವ ಬೆಸ್ಟ್ ಸಬ್ಜೆಕ್ಟ್. ಕರ್ನಾಟಕ ಕೆ.ಎಸ್.ಇ.ಎ.ಬಿ (KSEAB) ಹೊಸ ಬ್ಲೂಪ್ರಿಂಟ್ ಮತ್ತು ಪರೀಕ್ಷಾ ಮಾದರಿ ಇಲ್ಲಿದೆ:1. ಮ್ಯಾಥ್ಸ್ ಪರೀಕ್ಷಾ ಮಾದರಿ (80 Marks Theory + 20 Marks Internal)ಈಗ ಥಿಯರಿ ಪರೀಕ್ಷೆ ಇರುವುದು 80 ಅಂಕಗಳಿಗೆ ಮಾತ್ರ. ಉಳಿದ 20 ಅಂಕಗಳು ಕಾಲೇಜಿನ ಇಂಟರ್ನಲ್ಸ್ (Internal Assessment) ಮೂಲಕ ಸಿಗುತ್ತವೆ.ಭಾಗ (Part)ಪ್ರಶ್ನೆಯ ವಿಧಅಂಕಗಳುಗಮನಿಸಿPart AMCQ & Fill in the blanks20 ಅಂಕಗಳು15 MCQ + 5 Fill in the blanks. ಇಲ್ಲಿ ಸುಲಭವಾಗಿ ಅಂಕ ಗಳಿಸಬಹುದು.Part B2 ಅಂಕದ ಪ್ರಶ್ನೆಗಳು12 ಅಂಕಗಳು11 ರಲ್ಲಿ 6ಕ್ಕೆ ಉತ್ತರಿಸಬೇಕು (High choice).Part C3 ಅಂಕದ ಪ್ರಶ್ನೆಗಳು18 ಅಂಕಗಳು11 ರಲ್ಲಿ 6ಕ್ಕೆ ಉತ್ತರಿಸಬೇಕು.Part D5 ಅಂಕದ ಪ್ರಶ್ನೆಗಳು20 ಅಂಕಗಳು8 ರಲ್ಲಿ 4ಕ್ಕೆ ಉತ್ತರಿಸಬೇಕು.Part E10 ಅಂಕದ ಪ್ರಶ್ನೆ (6+4)10 ಅಂಕಗಳು2 ಪ್ರಶ್ನೆಗಳಲ್ಲಿ 1ಕ್ಕೆ ಉತ್ತರಿಸಬೇಕು (LPP & Integrals).2. ಅತಿ ಹೆಚ್ಚು ಅಂಕ ತರುವ ಅಧ್ಯಾಯಗಳು (Weightage)ಈ ಕೆಳಗಿನ ಅಧ್ಯಾಯಗಳ ಮೇಲೆ ಮೊದಲು ಗಮನ ಹರಿಸಿ:Calculus (ಅತಿ ಮುಖ್ಯ - ಸುಮಾರು 35-40 ಅಂಕಗಳು): ಇದರಲ್ಲಿ Continuity and Differentiability, Application of Derivatives, Integrals, Differential Equations ಬರುತ್ತವೆ. ಇದೊಂದೇ ಭಾಗವನ್ನು ಚೆನ್ನಾಗಿ ಓದಿದರೆ ನೀವು ಆರಾಮವಾಗಿ ಪಾಸ್ ಆಗಬಹುದು.Vectors & 3D Geometry (15-18 ಅಂಕಗಳು): ಇದು ತುಂಬಾ ಸುಲಭ ಮತ್ತು ಸ್ಕೋರಿಂಗ್ ಅಧ್ಯಾಯಗಳು.Matrices & Determinants (12 ಅಂಕಗಳು): ಇಲ್ಲಿ 5 ಅಂಕದ ಒಂದು ಮ್ಯಾಟ್ರಿಕ್ಸ್ ಮೆಥಡ್ ಲೆಕ್ಕ ಪಕ್ಕಾ ಬರುತ್ತದೆ.Relations and Functions (8 ಅಂಕಗಳು): 1-1 ಮತ್ತು Onto ಫಂಕ್ಷನ್ ಚೆಕ್ ಮಾಡುವ ಲೆಕ್ಕಗಳು ಮುಖ್ಯ.Probability (8 ಅಂಕಗಳು): ಕಂಡೀಷನಲ್ ಪ್ರಾಬಬಿಲಿಟಿ ಮತ್ತು ಬೇಸ್ ಥಿಯರಂ (Bayes' Theorem) ಓದಿ.3. ಪಾಸ್ ಆಗಲು "ಗ್ಯಾರಂಟಿ" ಪ್ರಶ್ನೆಗಳು (Passing Strategy)ನೀವು ಕೇವಲ 15-20 ದಿನ ಸರಿಯಾಗಿ ಓದಿದರೂ ಈ ಕೆಳಗಿನವುಗಳಿಂದ 40+ ಅಂಕ ಗಳಿಸಬಹುದು:Matrices (5 Marks): $AX = B$ ರೂಪದ ಈಕ್ವೇಶನ್ ಬಿಡಿಸುವುದು.LPP (6 Marks): ಗ್ರಾಫ್ ಬಿಡಿಸುವ ಲೆಕ್ಕ (Part E ನಲ್ಲಿ ಬರುತ್ತದೆ).3D Geometry (5 Marks): 'Shortest distance between two lines' ಅಥವಾ 'Derivations'.Derivatives/Integrals (5 Marks): ಪಕ್ಕಾ ಬರುವ ಡೆರಿವೇಶನ್‌ಗಳು ಮತ್ತು ಲೆಕ್ಕಗಳು.Calculus (6+4 Marks): Part E ನಲ್ಲಿ ಡೆಫಿನೈಟ್ ಇಂಟಿಗ್ರಲ್ ಪ್ರಾಪರ್ಟಿ ($P_4$ ಅಥವಾ $P_6$) ಮೇಲೆ 6 ಅಂಕದ ಪ್ರಶ್ನೆ ಇರುತ್ತದೆ.4. ಸ್ಮಾರ್ಟ್ ಟಿಪ್ಸ್ (Smart Tips)Formula Book: ಒಂದು ಸಣ್ಣ ಬುಕ್‌ನಲ್ಲಿ ಎಲ್ಲ ಫಾರ್ಮುಲಾಗಳನ್ನು ಬರೆದಿಟ್ಟುಕೊಳ್ಳಿ. ಪ್ರತಿದಿನ ಒಮ್ಮೆ ಕಣ್ಣಾಡಿಸಿ.Step Marks: ಮ್ಯಾಥ್ಸ್‌ನಲ್ಲಿ ಕೊನೆಯ ಉತ್ತರ ತಪ್ಪಾದರೂ ಪರವಾಗಿಲ್ಲ, ಹಂತಗಳಿಗೆ (Steps) ಅಂಕ ಸಿಗುತ್ತದೆ. ಹಾಗಾಗಿ ಅರ್ಧ ಗೊತ್ತಿದ್ದರೂ ಲೆಕ್ಕ ಬಿಡಿಸಿ.Previous Year Papers: ಕಳೆದ 5 ವರ್ಷದ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆಗಳನ್ನು ಬಿಡಿಸಿದರೆ ಶೇ. 60-70 ರಷ್ಟು ಅದೇ ಮಾದರಿಯ ಪ್ರಶ್ನೆಗಳು ಬರುತ್ತವೆ.ಸರ್ಕಾರಿ ಮೂಲ: ನೀವು ಬ್ಲೂಪ್ರಿಂಟ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು kseab.karnataka.gov.in ಗೆ ಭೇಟಿ ನೀಡಿ..</p>
 </section>
 
 <section>
-<h2>Mathematics</h2>
-<div class="card">
-📐 All Updates Coming Soon  
-Step-by-Step Solutions & Formula Sheets Uploading
-</div>
-</section>
-
-<section>
-<h2>Resource Hub</h2>
-<div class="card">
-📚 All Updates Coming Soon  
-Question Bank • PDFs • Video Tutorials
-</div>
-</section>
-
-<section>
-<h2>Career & Competitive Corner</h2>
-<div class="card">
-🚀 All Updates Coming Soon  
-Exam Tracker • Career Guidance • Future Planning
-</div>
+<h2>🧬 Biology</h2>
+<p>ಬಯಾಲಜಿ (Biology) ವಿಷಯವು ಪಿಯುಸಿಯಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಸ್ಕೋರ್ ಮಾಡಬಹುದಾದ ವಿಷಯ. ಇಲ್ಲಿ ನೀವು ಸರಿಯಾಗಿ ಚಿತ್ರಗಳನ್ನು (Diagrams) ಮತ್ತು ಪ್ರಮುಖ ಪದಗಳನ್ನು (Key terms) ನೆನಪಿಟ್ಟುಕೊಂಡರೆ 70/70 ಅಂಕ ಪಡೆಯುವುದು ಕೂಡ ಕಷ್ಟವಲ್ಲ.ಕೆ.ಎಸ್.ಇ.ಎ.ಬಿ (KSEAB) ಹೊಸ ಬ್ಲೂಪ್ರಿಂಟ್ ಮತ್ತು ಪರೀಕ್ಷಾ ಮಾದರಿ ಇಲ್ಲಿದೆ:1. ಬಯಾಲಜಿ ಪರೀಕ್ಷಾ ಮಾದರಿ (70 Marks Theory)ಭಾಗ (Part)ಪ್ರಶ್ನೆಯ ವಿಧಅಂಕಗಳುಗಮನಿಸಬೇಕಾದ ಅಂಶPart AMCQ & ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿ20 ಅಂಕಗಳು15 MCQ + 5 Fill in the blanks. ಇಲ್ಲಿ ಪಠ್ಯಪುಸ್ತಕದ ಸಾಲುಗಳಿಂದಲೇ ಪ್ರಶ್ನೆ ಕೇಳುತ್ತಾರೆ.Part B2 ಅಂಕದ ಪ್ರಶ್ನೆಗಳು10 ಅಂಕಗಳು8 ಪ್ರಶ್ನೆಗಳಲ್ಲಿ 5ಕ್ಕೆ ಉತ್ತರಿಸಬೇಕು.Part C3 ಅಂಕದ ಪ್ರಶ್ನೆಗಳು15 ಅಂಕಗಳು8 ಪ್ರಶ್ನೆಗಳಲ್ಲಿ 5ಕ್ಕೆ ಉತ್ತರಿಸಬೇಕು.Part D5 ಅಂಕದ ಪ್ರಶ್ನೆಗಳು25 ಅಂಕಗಳು11 ಪ್ರಶ್ನೆಗಳಲ್ಲಿ 5ಕ್ಕೆ ಉತ್ತರಿಸಬೇಕು. (ಇಲ್ಲಿ ಚಿತ್ರಗಳಿಗೆ ಆದ್ಯತೆ ಇರುತ್ತದೆ)2. ಅತಿ ಹೆಚ್ಚು ಅಂಕ ತರುವ ಪ್ರಮುಖ ಅಧ್ಯಾಯಗಳು (Weightage)Genetics and Evolution (20-25 ಅಂಕಗಳು): ಇದು ಅತಿ ಹೆಚ್ಚು ಅಂಕವಿರುವ ಭಾಗ. Principles of Inheritance ಮತ್ತು Molecular Basis of Inheritance ಅಧ್ಯಾಯಗಳು ತುಂಬಾ ಮುಖ್ಯ.Reproduction (15-18 ಅಂಕಗಳು): Human Reproduction ಮತ್ತು Sexual Reproduction in Flowering Plants ಅಧ್ಯಾಯಗಳಿಂದ ಚಿತ್ರಗಳು ಮತ್ತು 5 ಅಂಕದ ಪ್ರಶ್ನೆಗಳು ಗ್ಯಾರಂಟಿ.Biotechnology (12-15 ಅಂಕಗಳು): ಕೇವಲ ಎರಡು ಅಧ್ಯಾಯಗಳಿದ್ದರೂ ಹೆಚ್ಚಿನ ಅಂಕ ತಂದುಕೊಡುತ್ತವೆ. ಇದು ಓದಲು ಕೂಡ ಸುಲಭ.Ecology and Environment (12-15 ಅಂಕಗಳು): ಜನರಲ್ ಟಾಪಿಕ್‌ಗಳಾಗಿರುವುದರಿಂದ ನೀವು ಸ್ವಂತವಾಗಿಯೂ ಬರೆಯಬಹುದು.3. "ಗ್ಯಾರಂಟಿ" ಬರುವ ಚಿತ್ರಗಳು (Important Diagrams)ಬಯಾಲಜಿಯಲ್ಲಿ ಚಿತ್ರ ಬಿಡಿಸಿದರೆ ಅರ್ಧ ಅಂಕ ಸಿಕ್ಕಂತೆಯೇ. ಈ ಕೆಳಗಿನ ಚಿತ್ರಗಳನ್ನು ಕನಿಷ್ಠ 5 ಬಾರಿ ಅಭ್ಯಾಸ ಮಾಡಿ:Human Reproduction: Male & Female Reproductive System, Sperm Structure.Flowering Plants: T.S. of Anther, Embryo Sac, Structure of Ovule.Genetics: DNA Double Helix model (Watson & Crick).Biotech: Bioreactor, PCR process.Microbes: Biogas plant.4. ಸ್ಮಾರ್ಟ್ ಸ್ಟಡಿ ಟಿಪ್ಸ್ (Smart Tips)Key Words: ಉತ್ತರ ಬರೆಯುವಾಗ ಮುಖ್ಯವಾದ ವೈಜ್ಞಾನಿಕ ಪದಗಳ ಕೆಳಗೆ ಅಂಡರ್-ಲೈನ್ (Underline) ಮಾಡಿ. ಮೌಲ್ಯಮಾಪಕರಿಗೆ ಇದು ತುಂಬಾ ಇಷ್ಟವಾಗುತ್ತದೆ.Difference Between: 'DNA vs RNA', 'Spermatogenesis vs Oogenesis', 'Leading vs Lagging strand' ಇಂತಹ ವ್ಯತ್ಯಾಸ ತಿಳಿಸುವ ಪ್ರಶ್ನೆಗಳು ಪಕ್ಕಾ ಬರುತ್ತವೆ.NCERT ಓದಿ: ಬಯಾಲಜಿಯಲ್ಲಿ ಹೊರಗಿನಿಂದ ಏನೂ ಕೇಳುವುದಿಲ್ಲ. ಕೇವಲ NCERT ಪಠ್ಯಪುಸ್ತಕದ ಪ್ರತಿಯೊಂದು ಸಾಲನ್ನು ಓದಿದರೆ ಸಾಕು.5. ಪಾಸ್ ಆಗಲು ಸುಲಭದ ಹಾದಿ (Passing Package)Reproduction ಅಧ್ಯಾಯದ ಚಿತ್ರಗಳು.Biotechnology ಮತ್ತು Microbes in Human Welfare ಅಧ್ಯಾಯಗಳು.Ecology (ಪರಿಸರ ವಿಜ್ಞಾನ) ಭಾಗದ ಜನರಲ್ ಪ್ರಶ್ನೆಗಳು.MCQ ಗಳನ್ನು ಹಳೆಯ ಪೇಪರ್ ನೋಡಿ ಓದಿಕೊಳ್ಳಿ.ಸರ್ಕಾರಿ ದಾಖಲೆ ಪುರಾವೆ: ನೀವು ಅಧಿಕೃತ ಬ್ಲೂಪ್ರಿಂಟ್ ನೋಡಲು kseab.karnataka.gov.in ವೆಬ್‌ಸೈಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿ.git add .
+git commit -m "Update Physics daily notes - 21 Feb 2026"
+git push origin main</p>
 </section>
 
 <footer>
-© 2026 AXORA | Premium Exam-Oriented Fast Revision Platform  
-<br><br>
-For Doubts Contact: <strong>apatil75135@gmail.com</strong>
+© 2026 AXORA | Designed for Smart Students 💎
 </footer>
 
 </body>
