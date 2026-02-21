@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AXORA | Fast Revision</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background: radial-gradient(circle at top,#0f172a,#020617);
+color:white;
+overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+position:fixed;
+width:100%;
+padding:20px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:800;
+letter-spacing:2px;
+color:#38bdf8;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#1e3a8a,#0ea5e9);
+animation:gradientMove 6s infinite alternate;
+}
+
+@keyframes gradientMove{
+0%{background-position:left;}
+100%{background-position:right;}
+}
+
+.hero h1{
+font-size:80px;
+font-weight:800;
+letter-spacing:5px;
+margin-bottom:20px;
+animation:fadeIn 2s ease-in-out;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+opacity:0.9;
+animation:fadeIn 3s ease-in-out;
+}
+
+@keyframes fadeIn{
+0%{opacity:0;transform:translateY(30px);}
+100%{opacity:1;transform:translateY(0);}
+}
+
+/* SECTION */
+section{
+padding:100px 10%;
+text-align:center;
+border-top:1px solid rgba(255,255,255,0.1);
+}
+
+section h2{
+font-size:40px;
+color:#38bdf8;
+margin-bottom:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:40px;
+margin:20px auto;
+border-radius:20px;
+width:80%;
+backdrop-filter:blur(15px);
+transition:0.5s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 40px rgba(56,189,248,0.6);
+}
+
+/* FOOTER */
+footer{
+padding:40px;
+text-align:center;
+background:#020617;
+color:#94a3b8;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.hero h1{font-size:45px;}
+section h2{font-size:28px;}
+.card{width:95%;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">AXORA</div>
+</header>
+
+<div class="hero">
+<h1>AXORA</h1>
+<p>
+"ಶಿಕ್ಷಣವೇ ಮನುಷ್ಯನನ್ನು ಶ್ರೇಷ್ಠನಾಗಿಸುವ ಶಕ್ತಿ;  
+ಅದು ಜೀವನದ ದಿಕ್ಕನ್ನು ಬದಲಿಸುವ ಬೆಳಕು."
+</p>
+</div>
+
+<section>
+<h2>Physics</h2>
+<div class="card">
+⚡ All Updates Coming Soon  
+Premium Fast Revision Modules Under Development
+</div>
+</section>
+
+<section>
+<h2>Chemistry</h2>
+<div class="card">
+🧪 All Updates Coming Soon  
+Advanced Reaction Sheets & Smart Notes Loading
+</div>
+</section>
+
+<section>
+<h2>Biology</h2>
+<div class="card">
+🧬 All Updates Coming Soon  
+High Quality Diagrams & Genetics Notes Preparing
+</div>
+</section>
+
+<section>
+<h2>Mathematics</h2>
+<div class="card">
+📐 All Updates Coming Soon  
+Step-by-Step Solutions & Formula Sheets Uploading
+</div>
+</section>
+
+<section>
+<h2>Resource Hub</h2>
+<div class="card">
+📚 All Updates Coming Soon  
+Question Bank • PDFs • Video Tutorials
+</div>
+</section>
+
+<section>
+<h2>Career & Competitive Corner</h2>
+<div class="card">
+🚀 All Updates Coming Soon  
+Exam Tracker • Career Guidance • Future Planning
+</div>
+</section>
+
+<footer>
+© 2026 AXORA | Premium Exam-Oriented Fast Revision Platform  
+<br><br>
+For Doubts Contact: <strong>apatil75135@gmail.com</strong>
+</footer>
+
+</body>
+</html>
